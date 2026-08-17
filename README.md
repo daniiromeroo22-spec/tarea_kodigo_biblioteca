@@ -46,13 +46,13 @@ biblioteca-jwt-api/
 ### Requisitos previos
 - PHP 8.2 o superior
 - [Composer](https://getcomposer.org/download/)
-- MySQL / MariaDB (XAMPP funciona perfecto)
+- MySQL / MariaDB
 
 ### Pasos
 
 1. **Clonar el repositorio**
    ```bash
-   git clone <URL-de-este-repositorio>
+   git clone 
    cd biblioteca-jwt-api
    ```
 
